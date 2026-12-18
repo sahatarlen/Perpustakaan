@@ -56,3 +56,9 @@ Aplikasi pengelolaan perpustakaan berbasis PHP dan MySQL untuk mendukung adminis
 - HTML, CSS, dan JavaScript
 - Bootstrap dan Corona Admin
 - DataTables
+
+<h2>Tampilan Public Page</h2>
+<img src="assets/images/public.png">
+
+<h2>Tampilan Dashboard</h2>
+<img src="assets/images/dashboard.png">
